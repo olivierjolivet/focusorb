@@ -133,7 +133,61 @@
           We are opening early access to 200 teams next week. Reserve your spot
           before outreach starts.
         </p>
-        <a href="#">Reserve your spot</a>
+        <form>
+          <fieldset>
+            <legend>Your details</legend>
+            <p>
+              <label for="fullname">Full name</label>
+              <input
+                id="fullname"
+                name="fullname"
+                type="text"
+                autocomplete="name"
+                required
+              />
+            </p>
+
+            <p>
+              <label for="email">Work email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+              />
+            </p>
+            <p>
+              <label for="role">Your role</label>
+              <select id="role" name="role" required>
+                <option value="">Select a role</option>
+                <option value="founder">Founder</option>
+                <option value="operator">Operator</option>
+                <option value="engineer">Engineer</option>
+                <option value="designer">Designer</option>
+              </select>
+            </p>
+            <p>
+              <label for="team">Tell us about your team (optional)</label>
+              <textarea id="team" name="team" rows="3"></textarea>
+            </p>
+            <p id="beta-hint">
+              Beta participants commit to weekly check-ins and honest feedback
+              during the three-month pilot.
+            </p>
+            <p>
+              <input
+                id="beta_ack"
+                name="beta_ack"
+                type="checkbox"
+                aria-describedby="beta-hint"
+                required
+              />
+              <label for="beta_ack">I understand the beta obligations.</label>
+            </p>
+          </fieldset>
+          <button type="submit">Reserve beta seat</button>
+        </form>
       </section>
     </main>
 
